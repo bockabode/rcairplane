@@ -1,0 +1,14 @@
+Part,Type,Qty,Unit price,Line total,Link,Vendor,Funding,Notes
+Miuzei MG90S Micro Servos (8-pack),Part,1,23.98,23.98,https://www.amazon.com/dp/B0CP9F18RT,Miuzei,Grant,"Move ailerons, elevator, and rudder control surfaces"
+Carbon Fiber Tube 8×6×500 mm (2-pack),Part,1,9.99,9.99,https://www.amazon.com/dp/B0CD3HM1Y1,Abesterxox,Grant,Wing spar and fuselage boom for stiffness
+Shipping - Carbon Fiber Tubes,Shipping,1,6,6,,Abesterxox,Grant,Shipping charge for carbon fiber tubes
+ALECPEA CA Glue 3-Pack,Part,1,9.99,9.99,https://www.amazon.com/dp/B0DYPGRVP8,ALECPEA,Grant,"Bonds printed parts, spars, and hinges together"
+Servo Extension Cables (20 pcs),Part,1,8.99,8.99,https://www.amazon.com/dp/B0D459R172,Abvsdu,Grant,Extend servo leads from wings to receiver
+OVONIC 3S Lipo Battery 25C 2200mAh 11.1V Lipo Battery with Dean-Style T Connector for RC Airplane Helicopter Quadcopter RC Car Truck Boat(2 Packs),Part,1,32.99,32.99,https://amazon.com/dp/B08CZ4NQ7K,OVONIC,Grant,Running the esc
+Steel Pushrods & Control Horns,Part,1,9.98,9.98,https://www.amazon.com/dp/B07X7PCV38,AONTOKY,Grant,Link servos to control surfaces for steering
+Flysky FS-i6X Transmitter + FS-iA6B Receiver,Part,1,59.99,59.99,https://www.amazon.com/dp/B0744DPPL8,Flysky,Grant,Pilot radio and onboard receiver for control
+Kadrick M3 Hex Socket Screw Kit (780 pcs),Part,1,9.99,9.99,https://www.amazon.com/dp/B0GRV5NW7Q,Kadrick,Paying myself,"Fasten motor mount, wing, and printed sections"
+"Polymaker LW-PLA Filament 1.75 mm, 0.8 kg, Black",Part,1,24.99,24.99,https://www.amazon.com/dp/B09H2SL2PC,Polymaker,Paying myself,Lightweight filament for printing the airframe
+YoungRC A2212 1000KV Motor + 30A ESC + 1045 Props Kit,Part,1,22.99,22.99,https://www.amazon.com/dp/B0B3X6DD9Q,YoungRC,Paying myself,"Motor, speed controller, and prop for thrust"
+Bambu Lab P1S 3D Printer,Part,1,0,0,https://us.store.bambulab.com/products/p1s,Bambu Lab,Paying myself,Prints LW-PLA airframe and custom parts
+TOTAL,,,,219.88,,,,
