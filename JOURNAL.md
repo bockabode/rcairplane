@@ -3,7 +3,7 @@ title: "CUSTOM RC AIRPLANE"
 github: "https://github.com/bockabode/rcairplane"
 description: "This is a fully custom airplane using a combination of 3D printed parts and foamboard. \nI've had a lot of fun designed and racing RC cars and planes and watching YouTubers like rctestflight and Flitetest. "
 created_at: "2026-12-01"
-total_time: "22h"
+total_time: "18h 12m"
 ---
 
 # December 1, 2026: 3D model of wings/fuselage + testing
@@ -21,7 +21,7 @@ I also ran CFD testing on the wings and fuselage shape and iterated it based on 
 ![](https://fabricate.hackclub-assets.com/d39d4d3b2d592a0911b0336909e0a944a82653564dfeccd4a1faf71af94c8faf/image-png/Screenshot%202026-12-01%20122409.png)
 ![](https://fabricate.hackclub-assets.com/212b5a1fbb31208f0afc8df5ca2c30d31842f8162d4d2471de9b55b6e957d3cd/image-png/Screenshot%202026-12-01%20122416.png)
 
-**Total time spent: 20h**
+**Total time spent: 15h**
 
 # December 1, 2026 (entry 2): Wiring layout and research
 <!-- fabricate:entry 4342 -->
@@ -35,3 +35,18 @@ Additionally did some more research on flight controllers and I plan to design m
 ![](https://fabricate.hackclub-assets.com/9dbb367e4ae8c60d89d5684f5e03b56e50e8af27ffeffec60d5d6ee6c85b0020/image-png/Screenshot%202026-12-01%20172329.png)
 
 **Total time spent: 2h**
+
+# December 1, 2026 (entry 3): Designed cargo door
+<!-- fabricate:entry 4350 -->
+
+Did some thinking and research, came to a design for a cargo door. 
+I'm going to try to use springs to ensure the door 'flops' open when the servo twists away.
+I may have to beef up the servo arm because of the force that the springs will exert on it, still not sure how I'm going to adhere the springs to their holes...(glue? a sort of cap piece?)
+Anyway also worked on the wiring channels for this part.
+
+![](https://fabricate.hackclub-assets.com/07628d823278bf7bff33a547323203b565cb0009c27e6ffdff643138fc3329ff/image-png/Screenshot%202026-12-01%20191537.png)
+![](https://fabricate.hackclub-assets.com/e00b2ee4d1f9bdbd96c1e3857204dd8ec78d70f17472cb752845af29a4b178a4/image-png/Screenshot%202026-12-01%20191542.png)
+![](https://fabricate.hackclub-assets.com/3a0036d3ee71f091c5c43dbf9796461187b480d1060fcdb4594de399e9b20cbc/image-png/Screenshot%202026-12-01%20191554.png)
+![](https://fabricate.hackclub-assets.com/1d021f433e680c22bebca0251636e56d591fdd56c71314cef90cc92898ec7eec/image-png/Screenshot%202026-12-01%20190603.png)
+
+**Total time spent: 1h 12m**
