@@ -1,0 +1,24 @@
+---
+title: "CUSTOM RC AIRPLANE"
+github: "https://github.com/bockabode/rcairplane"
+description: "This is a fully custom airplane using a combination of 3D printed parts and foamboard. \nI've had a lot of fun designed and racing RC cars and planes and watching YouTubers like rctestflight and Flitetest. "
+created_at: "2026-12-01"
+total_time: "20h"
+---
+
+# December 1, 2026: 3D model of wings/fuselage + testing
+<!-- fabricate:entry 4321 -->
+
+Been working on this project over the past couple weeks and weekends. 
+Sketched out design first, did research and looked through others building planes to determine whether I wanted a 1 or 2 motor setup, to make a utility or trainer plane type, etc. 
+This is an interesting guide: https://www.instructables.com/Design-Build-Your-Own-Electric-RC-Airplane
+
+Worked on CAD skills in Onshape until I was competent enough to start. Began working on the wing shaping. For a while I though it was a good idea to 3D-print the entire airplane but recently decided to only print the fuselage itself keeping the wings foamboard. I'll redesign the wingtips as 3D printable plates in order to keep wing shape and also I'll design spars to equally space across the wings. 
+
+I also ran CFD testing on the wings and fuselage shape and iterated it based on what I saw. Tried to keep the plane body itself thin.
+
+![](https://fabricate.hackclub-assets.com/a8591dbd0f73e350f84c9fe4deae87ce780665af7421477c754046711db98aff/image-png/Screenshot%202026-12-01%20122401.png)
+![](https://fabricate.hackclub-assets.com/d39d4d3b2d592a0911b0336909e0a944a82653564dfeccd4a1faf71af94c8faf/image-png/Screenshot%202026-12-01%20122409.png)
+![](https://fabricate.hackclub-assets.com/212b5a1fbb31208f0afc8df5ca2c30d31842f8162d4d2471de9b55b6e957d3cd/image-png/Screenshot%202026-12-01%20122416.png)
+
+**Total time spent: 20h**
