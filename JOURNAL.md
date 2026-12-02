@@ -3,7 +3,7 @@ title: "CUSTOM RC AIRPLANE"
 github: "https://github.com/bockabode/rcairplane"
 description: "This is a fully custom airplane using a combination of 3D printed parts and foamboard. \nI've had a lot of fun designed and racing RC cars and planes and watching YouTubers like rctestflight and Flitetest. "
 created_at: "2026-12-01"
-total_time: "20h"
+total_time: "22h"
 ---
 
 # December 1, 2026: 3D model of wings/fuselage + testing
@@ -22,3 +22,16 @@ I also ran CFD testing on the wings and fuselage shape and iterated it based on 
 ![](https://fabricate.hackclub-assets.com/212b5a1fbb31208f0afc8df5ca2c30d31842f8162d4d2471de9b55b6e957d3cd/image-png/Screenshot%202026-12-01%20122416.png)
 
 **Total time spent: 20h**
+
+# December 1, 2026 (entry 2): Wiring layout and research
+<!-- fabricate:entry 4342 -->
+
+Researching how to lay out wiring in a plane, then making the appropriate changes in CAD. 
+Spent about 30 minutes laying out the wiring in MSPaint, and then changing around the rest of the CAD to fit in the wires.
+Considered adding a BEC (battery electric controller), which basically controls the voltage coming from the battery but decided to choose an ESC with the BEC included. 
+Additionally did some more research on flight controllers and I plan to design my own.
+
+![](https://fabricate.hackclub-assets.com/3850886973cba763b48997592992de48b82915cf0bdac8ca9ffaadaab2fcaf0a/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/9dbb367e4ae8c60d89d5684f5e03b56e50e8af27ffeffec60d5d6ee6c85b0020/image-png/Screenshot%202026-12-01%20172329.png)
+
+**Total time spent: 2h**
