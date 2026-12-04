@@ -3,7 +3,7 @@ title: "CUSTOM RC AIRPLANE"
 github: "https://github.com/bockabode/rcairplane"
 description: "This is a fully custom airplane using a combination of 3D printed parts and foamboard. \nI've had a lot of fun designed and racing RC cars and planes and watching YouTubers like rctestflight and Flitetest. "
 created_at: "2026-12-01"
-total_time: "18h 12m"
+total_time: "21h 12m"
 ---
 
 # December 1, 2026: 3D model of wings/fuselage + testing
@@ -50,3 +50,18 @@ Anyway also worked on the wiring channels for this part.
 ![](https://fabricate.hackclub-assets.com/1d021f433e680c22bebca0251636e56d591fdd56c71314cef90cc92898ec7eec/image-png/Screenshot%202026-12-01%20190603.png)
 
 **Total time spent: 1h 12m**
+
+# December 3, 2026: Redesigning CAD
+<!-- fabricate:entry 4574 -->
+
+Working on redesigning the fuselage so it's lighter - I've gone from around 1kg to 200-300g of filament. 
+Thinned the walls from about 4mm to 0.6mm in body parts and 1mm in structural areas. Harder than it sounds as each time you edit the wall thickness you have to recheck dependencies...fun stuff! 
+
+Also learned how to and did some part lightening on the back cargo bay door, along with redesigning that part to make sure it was a weight-efficient as possible.
+
+![](https://fabricate.hackclub-assets.com/0920be68403495e840d139779119389542b3cf93591ea9990bac9cff685fdfe6/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/60879270b91cbeea794841d26d4ceba9f6164b3ab36f4893158f7eda646fa63f/image-png/Screenshot%202026-12-03%20103741.png)
+![](https://fabricate.hackclub-assets.com/86953b24fb86a28bd6e2259805e2aa38ee2432a4922146faa9e7cbe686b2a0af/image-png/Screenshot%202026-12-03%20104142.png)
+
+**Total time spent: 3h**
