@@ -3,7 +3,7 @@ title: "CUSTOM RC AIRPLANE"
 github: "https://github.com/bockabode/rcairplane"
 description: "This is a fully custom airplane using a combination of 3D printed parts and foamboard. \nI've had a lot of fun designed and racing RC cars and planes and watching YouTubers like rctestflight and Flitetest. "
 created_at: "2026-12-01"
-total_time: "21h 12m"
+total_time: "24h 12m"
 ---
 
 # December 1, 2026: 3D model of wings/fuselage + testing
@@ -63,5 +63,21 @@ Also learned how to and did some part lightening on the back cargo bay door, alo
 
 ![](https://fabricate.hackclub-assets.com/60879270b91cbeea794841d26d4ceba9f6164b3ab36f4893158f7eda646fa63f/image-png/Screenshot%202026-12-03%20103741.png)
 ![](https://fabricate.hackclub-assets.com/86953b24fb86a28bd6e2259805e2aa38ee2432a4922146faa9e7cbe686b2a0af/image-png/Screenshot%202026-12-03%20104142.png)
+
+**Total time spent: 3h**
+
+# December 4, 2026: Designed nose/front fuselage
+<!-- fabricate:entry 4694 -->
+
+Did some research about proper sizing for front nose cone, then began navigating onshape to figure out how to get the right dimensions from the main body to a new part studio. Learning how to do ribs in onshape so that when I shell the main front part of the fuselage I can rib the motor mount to the outside shell, but it's sloped so I have to extend the ribs somehow...
+
+Added to assembly and the plane is coming together.
+
+![](https://fabricate.hackclub-assets.com/616659a90557fd1ea0e2abbf5da7c38252bac8fd40b3327400041d0aa4d59f01/image-png/Screenshot%202026-12-04%20134858.png)
+![](https://fabricate.hackclub-assets.com/7097da2c5d310cbf81e5fca3f81aa7d7983627c6c7d46d1e2e7169d79f44ba2d/image-png/Screenshot%202026-12-04%20134930.png)
+![](https://fabricate.hackclub-assets.com/8731404e295e53860645fdad384f7e3cd2d7b0b62f71e5f9ee45edddac88fb26/image-png/Screenshot%202026-12-04%20134939.png)
+![](https://fabricate.hackclub-assets.com/bc9fd03e0d89b8b257b7577fa6ba9e668502066d59869c039f7ef416f643cd16/image-png/Screenshot%202026-12-04%20135853.png)
+![](https://fabricate.hackclub-assets.com/f0ca04adcfbf5cda74bd991b271023589884923e3c0a817dc57aaad48b1e2ab1/image-png/Screenshot%202026-12-04%20135856.png)
+![](https://fabricate.hackclub-assets.com/67a369024193cf8cbd9cfa039f1610293b01b04f9fd7d576c7352de34542e979/image-png/Screenshot%202026-12-04%20140527.png)
 
 **Total time spent: 3h**
