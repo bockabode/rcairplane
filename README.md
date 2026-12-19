@@ -17,6 +17,6 @@ Designing a 3D-printed airplane. https://cad.onshape.com/documents/d939eb50454a6
 | [Readi-Board Foam Board 20x30 in](https://www.dollartree.com/readi-board-white-foam-boards/809955) | 10 | $1.25 | $12.50 | Dollar Tree | Grant | Wing skins, ailerons, tail |
 | [Kadrick M3 Hex Socket Screw Kit](https://www.amazon.com/dp/B0GRV5NW7Q) | 1 | $9.99 | $9.99 | Kadrick | Self | Fasteners |
 | [Polymaker LW-PLA 0.8 kg](https://www.amazon.com/dp/B09H2SL2PC) | 1 | $24.99 | $24.99 | Polymaker | Self | Airframe filament |
-| [YoungRC A2212 1000KV + 30A ESC + 1045 Props](https://www.amazon.com/dp/B0B3X6DD9Q) | 1 | $22.99 | $22.99 | YoungRC | Self | Propulsion |
+| [YoungRC A2212 1000KV + 30A ESC + 1045 Props](https://www.amazon.com/dp/B0B3X6DD9Q) | 1 | $22.99 | $22.99 | YoungRC | Self | Moving the plane |
 | [Bambu Lab P1S](https://us.store.bambulab.com/products/p1s) | 1 | $399.00 | $399.00 | Bambu Lab | Already own | Prints airframe |
 | **Grant total (incl. shipping)** | | | **$207.40** | | | |
