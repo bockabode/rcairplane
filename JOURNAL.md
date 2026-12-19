@@ -3,7 +3,7 @@ title: "CUSTOM RC AIRPLANE"
 github: "https://github.com/bockabode/rcairplane"
 description: "This is a fully custom airplane using a combination of 3D printed parts and foamboard. \nI've had a lot of fun designed and racing RC cars and planes and watching YouTubers like rctestflight and Flitetest. "
 created_at: "2026-12-01"
-total_time: "24h 12m"
+total_time: "38h 12m"
 ---
 
 # December 1, 2026: 3D model of wings/fuselage + testing
@@ -81,3 +81,58 @@ Added to assembly and the plane is coming together.
 ![](https://fabricate.hackclub-assets.com/67a369024193cf8cbd9cfa039f1610293b01b04f9fd7d576c7352de34542e979/image-png/Screenshot%202026-12-04%20140527.png)
 
 **Total time spent: 3h**
+
+# December 15, 2026: Design testing of the nosecone
+<!-- fabricate:entry 6404 -->
+
+Learned how to rib parts in onshape to add ribs to the nosecone, did stress testing to find the right thickness of the motor plate, and 3D printed and test-fit the motor in 
+
+It's a drone motor, so the entire thing spins meaning that I have to leave clearance on the sides around the motor as to not inhibit its spin.
+
+Additionally the screws on the back aren't on a perfect grid, the screw holes on one diagonal are different lengths apart than on the other, so I had to re print to get the right spacing. 
+
+Finally I worked on part lightening the nosecone which took it from like 55g to 45g, still quite heavy.  I may have to move the cargo door to the center of the plane.
+
+![](https://fabricate.hackclub-assets.com/1e8165593a1c8b86a0357951d21219d5d6c7d52205812191fd1d4879b7eda854/image-png/Screenshot_20261215_094708.png)
+![](https://fabricate.hackclub-assets.com/9ec63ad17961b8b19b20874bb7af0808dcd6bf069fa5270cf6ba576b89a5a3a3/image-png/Screenshot_20261215_094655.png)
+
+**Total time spent: 4h**
+
+# December 15, 2026 (entry 2): Designed connecting interface between body parts + more
+<!-- fabricate:entry 6476 -->
+
+Designed the connecting 'joints' between the frames of the body. Worked on both the nose cone and the body to ensure they join together well. 
+Also, I tested the fit of the motor in a shortened version of the motor mount, and it works well except for the fact that I need to slightly change the placement of the screw. 
+Learned how to user 'edit in context'; learned how to split parts more efficiently; learned how to use linear pattern to properly mirror features.
+
+![](https://fabricate.hackclub-assets.com/db3d36c57fd8d2e555d3ed75ead607aab40112ad771931e99543c0cc2f01a16e/image-png/Untitled%20design.png)
+![](https://fabricate.hackclub-assets.com/2ed060bf3620336fecafa66cf631a245d4ebc0d244f8e5d97a4acf9800924c7e/image-png/Screenshot_20261215_224747.png)
+![](https://fabricate.hackclub-assets.com/cb4476960d72c95444f729f46190f3c820ec73dbe783efbb459a3d502c3511da/image-png/Screenshot_20261215_225432.png)
+![](https://fabricate.hackclub-assets.com/e7c1a0781ee823602b11da3eb44a2758b263a446b9e2773792751e35e6673ca1/image-png/Screenshot_20261215_225426.png)
+
+**Total time spent: 2h**
+
+# December 18, 2026: Planned + Designed wings, Real-world testing
+<!-- fabricate:entry 6895 -->
+
+Researched the best way to make wings along with connecting the body properly. I went with carbon tubes as the structural part and I'll use dollar store foamboard to design the wings, which will 'wrap' around the ribs I'll slide onto the carbon tubes. 
+
+I did some research on the best length of chords and vertical stabilizers. The moving part of the stabilizer should be about 1/3 of the length of the vert. stabilizer itself, and the vertical stabilizer itself should only be 35% of the area of the horizontal stabilizer. The image below is a good representation of this. 
+
+Also, I was finally able to properly test the motor with the full front nose cone. It's strong and I should be able to stay under ~850g for the total weight which will be difficult but doable. 
+
+Finally I worked on the assembly in Onshape, cleaning it up to better communicate my ideas for my design review. Hopefully <10hrs of work away (:
+
+![](https://fabricate.hackclub-assets.com/e11bccd2de1d28696e5953771129a62946fade2051030f9dc0951fd1a3720f35/image-png/Screenshot_20261218_215856.png)
+![](https://fabricate.hackclub-assets.com/cb4476960d72c95444f729f46190f3c820ec73dbe783efbb459a3d502c3511da/image-png/Screenshot_20261215_225432.png)
+![](https://fabricate.hackclub-assets.com/d42f6fd0895cf71ae268b63a1c8b21b0707e0d7418e451d3ec765c91cc10ebb5/image-png/65486a402c3567ce8735cda7.png)
+![](https://fabricate.hackclub-assets.com/f59f63aaeb6fab054f71a0ac1b62d64a516fb5361db670ff51c13e626ebf1436/image-jpeg/IMG_4662.jpg)
+![](https://fabricate.hackclub-assets.com/1f7222e701f13be7d70143edc4f722580645f69d6bab6f8141751129a0120062/image-png/onshape-airfoil-sketch-offset-failed.png)
+![](https://fabricate.hackclub-assets.com/601c7391879bc9f0db6249b543a5db6b2684d44615082034f3737b75ff1773e1/image-png/onshape-full-airframe-wing-and-tail-spars.png)
+![](https://fabricate.hackclub-assets.com/3be5a081af78823e8d08e637b56ddec7c45bc72a2acc593179cd9ef6b3c08e50/image-png/onshape-full-airframe-with-vertical-fin.png)
+![](https://fabricate.hackclub-assets.com/7d1d295035cdb4de5ccbfdf259afd33a07b5e2f79da645025040fb7fa4780da4/image-png/onshape-fuselage-wing-ribs-top-view.png)
+![](https://fabricate.hackclub-assets.com/12216b59786000c8d2ae25815dce644e7988780268f9513e7cb54837312f5e1a/image-png/onshape-section-view-cup-mount.png)
+![](https://fabricate.hackclub-assets.com/de8a4795795c743dad5e1b1871f5ef3df63f4d27e85131aaf28a6f5048ce3eaf/image-png/onshape-tail-fin-rudder-and-rod.png)
+![](https://fabricate.hackclub-assets.com/d1287f5f60e3516223d0e27104d27226dd05ae1f40d4a45344100b8a32812b57/image-png/onshape-wing-rib-airfoil-with-spar-hole.png)
+
+**Total time spent: 8h**
