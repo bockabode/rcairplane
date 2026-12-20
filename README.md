@@ -32,3 +32,6 @@ No firmware on this project - the reciever/controller drives the ESC and servos 
 | **Grant total (incl. shipping & tax)** | | | **$252.78** | | | |
 | **Self-funded total** | | | **$456.97** | | | |
 | **Total including shipping** | | | **$709.75** | | | |
+
+
+Throughout this project, I used AI to fix Onshape errors with extrusions, revolves etc. No plugins were used. I 
