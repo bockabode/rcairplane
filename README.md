@@ -2,7 +2,7 @@ Designing a 3D-printed airplane. https://cad.onshape.com/documents/d939eb50454a6
 - Check my journal to see progress!
 This is a fully custom airplane using a combination of 3D printed parts and foamboard. I'm going to including a working servo operated cargo door to drop stuff, along with having ample storage in the body of the plane for relatively light things. I've had a lot of fun designing and racing RC cars (as you may see in the backgrounds of some photos) and flying planes and watching YouTubers like rctestflight and Flitetest! I've always wanted to design an airplane, hopefully I will get funding to make it a reality! 
 
-<img width="1343" height="640" alt="Screenshot_20261218_221317" src="https://github.com/user-attachments/assets/bea9635c-1f12-470b-a0f9-0f6cdef69c8b" />
+<img width="585" height="906" alt="image" src="https://github.com/user-attachments/assets/3e98ef3e-4576-4359-bec2-ee7d52fc95fe" />
 
 
 
@@ -16,13 +16,18 @@ This is a fully custom airplane using a combination of 3D printed parts and foam
 | Shipping, carbon spar (UPS Ground) | 1 | $11.41 | $11.41 | ReadyMadeRC | Grant | |
 | [ALECPEA CA Glue 3-Pack](https://www.amazon.com/dp/B0DYPGRVP8) | 1 | $9.99 | $9.99 | ALECPEA | Grant | Bonds printed parts, spars, hinges |
 | [Servo Extension Cables (20 pcs)](https://www.amazon.com/dp/B0D459R172) | 1 | $8.99 | $8.99 | Abvsdu | Grant | Wing servo leads |
-| [OVONIC 3S 2200mAh 25C LiPo (2-pack, Deans)](https://amazon.com/dp/B08CZ4NQ7K) | 1 | $32.99 | $32.99 | OVONIC | Grant | Main power |
+| [OVONIC 3S 2200mAh 25C LiPo (2-pack, Deans)](https://www.amazon.com/dp/B08CZ4NQ7K) | 1 | $32.99 | $32.99 | OVONIC | Grant | Main power |
 | [Steel Pushrods & Control Horns](https://www.amazon.com/dp/B07X7PCV38) | 1 | $9.98 | $9.98 | AONTOKY | Grant | Servo linkages |
+| [Readi-Board Foam Board 20x30 in](https://www.dollartree.com/readi-board-white-foam-boards/809955) | 10 | $1.25 | $12.50 | Dollar Tree | Grant | Wing skins, ailerons, tail |
+| [Bambu Hotend, P1 Series 0.2 mm](https://us.store.bambulab.com/products/bambu-hotend-p1-series?id=42475178983560) | 1 | $14.99 | $14.99 | Bambu Store | Grant | Thinner printed walls |
+| Shipping, Bambu hotend (Standard) | 1 | $6.99 | $6.99 | Bambu Store | Grant | |
 | [Flysky FS-i6X + FS-iA10B](https://www.amazon.com/dp/B07Z9YNP7S) | 1 | $61.99 | $61.99 | Flysky | Grant | Radio, 10-ch receiver |
 | [M3 Brass Heat-Set Inserts (100 pcs)](https://www.amazon.com/dp/B0FDKYTMZ8) | 1 | $6.99 | $6.99 | Pretward | Grant | Threads in printed parts |
-| [Readi-Board Foam Board 20x30 in](https://www.dollartree.com/readi-board-white-foam-boards/809955) | 10 | $1.25 | $12.50 | Dollar Tree | Grant | Wing skins, ailerons, tail |
+| Sales tax (10.2%) | 1 | $23.40 | $23.40 | | Grant | |
 | [Kadrick M3 Hex Socket Screw Kit](https://www.amazon.com/dp/B0GRV5NW7Q) | 1 | $9.99 | $9.99 | Kadrick | Self | Fasteners |
 | [Polymaker LW-PLA 0.8 kg](https://www.amazon.com/dp/B09H2SL2PC) | 1 | $24.99 | $24.99 | Polymaker | Self | Airframe filament |
-| [YoungRC A2212 1000KV + 30A ESC + 1045 Props](https://www.amazon.com/dp/B0B3X6DD9Q) | 1 | $22.99 | $22.99 | YoungRC | Self | Moving the plane |
+| [YoungRC A2212 1000KV + 30A ESC + 1045 Props](https://www.amazon.com/dp/B0B3X6DD9Q) | 1 | $22.99 | $22.99 | YoungRC | Self | Motor, ESC, prop |
 | [Bambu Lab P1S](https://us.store.bambulab.com/products/p1s) | 1 | $399.00 | $399.00 | Bambu Lab | Already own | Prints airframe |
-| **Grant total (incl. shipping)** | | | **$207.40** | | | |
+| **Grant total (incl. shipping & tax)** | | | **$252.78** | | | |
+| **Self-funded total** | | | **$456.97** | | | |
+| **Total including shipping** | | | **$709.75** | | | |
