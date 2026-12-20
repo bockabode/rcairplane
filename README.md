@@ -34,4 +34,4 @@ No firmware on this project - the reciever/controller drives the ESC and servos 
 | **Total including shipping** | | | **$709.75** | | | |
 
 
-Throughout this project, I used AI to fix Onshape errors with extrusions, revolves etc. No plugins were used. I 
+Throughout this project, I used AI to fix Onshape errors with extrusions, revolves etc. No plugins were used. 
