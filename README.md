@@ -1,6 +1,7 @@
 Designing a 3D-printed airplane. https://cad.onshape.com/documents/d939eb50454a62ef87a960cd/w/b7ff33d2d99e3053e613d612/e/58ae27a1d2a719e7e4a14146
 - Check my journal to see progress!
-This is a fully custom airplane using a combination of 3D printed parts and foamboard. I'm going to including a working servo operated cargo door to drop stuff, along with having ample storage in the body of the plane for relatively light things. I've had a lot of fun designing and racing RC cars (as you may see in the backgrounds of some photos) and flying planes and watching YouTubers like rctestflight and Flitetest! I've always wanted to design an airplane, hopefully I will get funding to make it a reality! 
+This is a fully custom airplane using a combination of 3D printed parts and foamboard. I'm going to including a working servo operated cargo door to drop stuff, along with having ample storage in the body of the plane for relatively light things. I've had a lot of fun designing and racing RC cars (as you may see in the backgrounds of some photos) and flying planes and watching YouTubers like rctestflight and Flitetest! I've always wanted to design an airplane, hopefully I will get funding to make it a reality!
+No firmware on this project - the reciever/controller drives the ESC and servos directly, so no firmware is needed
 
 # Wiring Diagram Below
 <img width="585" height="906" alt="image" src="https://github.com/user-attachments/assets/ab8a0923-82cd-46a2-a00c-18e72d1e4972" />
