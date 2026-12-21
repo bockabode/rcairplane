@@ -14,6 +14,10 @@ This is a fully custom airplane using a combination of 3D printed parts and foam
 7. Heated inserts are not modeled but anywhere a screw goes so does an insert.
 
 <img width="1115" height="747" alt="image" src="https://github.com/user-attachments/assets/e0d80876-7d9d-400a-beb3-091bc46e8ff7" />
+<img width="1737" height="3088" alt="image" src="https://github.com/user-attachments/assets/529ff2f2-6cea-402f-84ba-468c2790d193" />
+<img width="1009" height="840" alt="image" src="https://github.com/user-attachments/assets/98a9ad9b-e305-4269-88fd-301dbac29e84" />
+
+
 
 # Wiring Diagram Below
 <img width="2010" height="1882" alt="image" src="https://github.com/user-attachments/assets/92f40f18-2ffc-4cdb-bef8-b50a6914ec28" />
