@@ -21,7 +21,7 @@ I also ran CFD testing on the wings and fuselage shape and iterated it based on 
 ![](https://fabricate.hackclub-assets.com/d39d4d3b2d592a0911b0336909e0a944a82653564dfeccd4a1faf71af94c8faf/image-png/Screenshot%202026-12-01%20122409.png)
 ![](https://fabricate.hackclub-assets.com/212b5a1fbb31208f0afc8df5ca2c30d31842f8162d4d2471de9b55b6e957d3cd/image-png/Screenshot%202026-12-01%20122416.png)
 
-**Total time spent: 15h**
+**Total time spent: 5h**
 
 # December 1, 2026 (entry 2): Wiring layout and research
 <!-- fabricate:entry 4342 -->
