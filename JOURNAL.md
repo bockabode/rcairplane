@@ -3,7 +3,7 @@ title: "CUSTOM RC AIRPLANE"
 github: "https://github.com/bockabode/rcairplane"
 description: "This is a fully custom airplane using a combination of 3D printed parts and foamboard. \nI've had a lot of fun designed and racing RC cars and planes and watching YouTubers like rctestflight and Flitetest. "
 created_at: "2026-12-01"
-total_time: "38h 12m"
+total_time: "33h 12m"
 ---
 
 # December 1, 2026: 3D model of wings/fuselage + testing
@@ -13,12 +13,6 @@ Been working on this project over the past couple weeks and weekends.
 Sketched out design first, did research and looked through others building planes to determine whether I wanted a 1 or 2 motor setup, to make a utility or trainer plane type, etc. 
 This is an interesting guide: https://www.instructables.com/Design-Build-Your-Own-Electric-RC-Airplane
 
-Worked on CAD skills in Onshape until I was competent enough to start. Began working on the wing shaping. For a while I though it was a good idea to 3D-print the entire airplane but recently decided to only print the fuselage itself keeping the wings foamboard. I'll redesign the wingtips as 3D printable plates in order to keep wing shape and also I'll design spars to equally space across the wings. 
-
-I also ran CFD testing on the wings and fuselage shape and iterated it based on what I saw. Tried to keep the plane body itself thin.
-
-![](https://fabricate.hackclub-assets.com/a8591dbd0f73e350f84c9fe4deae87ce780665af7421477c754046711db98aff/image-png/Screenshot%202026-12-01%20122401.png)
-![](https://fabricate.hackclub-assets.com/d39d4d3b2d592a0911b0336909e0a944a82653564dfeccd4a1faf71af94c8faf/image-png/Screenshot%202026-12-01%20122409.png)
 ![](https://fabricate.hackclub-assets.com/212b5a1fbb31208f0afc8df5ca2c30d31842f8162d4d2471de9b55b6e957d3cd/image-png/Screenshot%202026-12-01%20122416.png)
 
 **Total time spent: 5h**
@@ -115,7 +109,29 @@ Learned how to user 'edit in context'; learned how to split parts more efficient
 # December 18, 2026: Planned + Designed wings, Real-world testing
 <!-- fabricate:entry 6895 -->
 
-Researched the best way to make wings along with connecting the body properly. I went with carbon tubes as the structural part and I'll use dollar store foamboard to design the wings, which will 'wrap' around the ribs I'll slide onto the carbon tubes. 
+Researched the best way to make wings along with connecting the body properly. I went with carbon tubes as the structural part and I'll use dollar store foamboard to design the wings, which will 'wrap' around the ribs I'll slide onto the carbon tubes.
+
+![](https://fabricate.hackclub-assets.com/e11bccd2de1d28696e5953771129a62946fade2051030f9dc0951fd1a3720f35/image-png/Screenshot_20261218_215856.png)
+![](https://fabricate.hackclub-assets.com/cb4476960d72c95444f729f46190f3c820ec73dbe783efbb459a3d502c3511da/image-png/Screenshot_20261215_225432.png)
+![](https://fabricate.hackclub-assets.com/d42f6fd0895cf71ae268b63a1c8b21b0707e0d7418e451d3ec765c91cc10ebb5/image-png/65486a402c3567ce8735cda7.png)
+![](https://fabricate.hackclub-assets.com/f59f63aaeb6fab054f71a0ac1b62d64a516fb5361db670ff51c13e626ebf1436/image-jpeg/IMG_4662.jpg)
+
+**Total time spent: 5h**
+
+# December 19, 2026: Finalizing the design and working on the final assembly
+<!-- fabricate:entry 7049 -->
+
+Worked on finalizing the design of the airplane walls and body, along with updating the BOM and pushing changes to github. 
+Increasing the walls of part of one design in Onshape often leads to others being affected with means errors in the feature tree. Mostly I can push this stuff to deal with right before I print (simple extrusion errors can be fixed super quickly) however some of the stuff I've had to deal with especially because of a ton of print failures after making the walls too thin. I set them to 0.6mm with a 0.4mm nozzle then also tried 0.8mm walls but still no luck. Tonight I'm printing with 1.0mm walls however I'm pretty sure this will be too thick for the actual plane so I'll need to get a 0.2mm nozzle on my BOM. 
+
+I'd include a picture of my spaghetti print failure here but I didn't take one );
+
+![](https://fabricate.hackclub-assets.com/66a7f02edbd5ece30b234e48fe00a8042b850bd6d195da74e9f1f5add6844ec4/image-png/image.png)
+
+**Total time spent: 3h**
+
+# December 19, 2026 (entry 2): Finalizing the design and working on Onshape communication
+<!-- fabricate:entry 7050 -->
 
 I did some research on the best length of chords and vertical stabilizers. The moving part of the stabilizer should be about 1/3 of the length of the vert. stabilizer itself, and the vertical stabilizer itself should only be 35% of the area of the horizontal stabilizer. The image below is a good representation of this. 
 
@@ -123,16 +139,15 @@ Also, I was finally able to properly test the motor with the full front nose con
 
 Finally I worked on the assembly in Onshape, cleaning it up to better communicate my ideas for my design review. Hopefully <10hrs of work away (:
 
-![](https://fabricate.hackclub-assets.com/e11bccd2de1d28696e5953771129a62946fade2051030f9dc0951fd1a3720f35/image-png/Screenshot_20261218_215856.png)
-![](https://fabricate.hackclub-assets.com/cb4476960d72c95444f729f46190f3c820ec73dbe783efbb459a3d502c3511da/image-png/Screenshot_20261215_225432.png)
-![](https://fabricate.hackclub-assets.com/d42f6fd0895cf71ae268b63a1c8b21b0707e0d7418e451d3ec765c91cc10ebb5/image-png/65486a402c3567ce8735cda7.png)
-![](https://fabricate.hackclub-assets.com/f59f63aaeb6fab054f71a0ac1b62d64a516fb5361db670ff51c13e626ebf1436/image-jpeg/IMG_4662.jpg)
 ![](https://fabricate.hackclub-assets.com/1f7222e701f13be7d70143edc4f722580645f69d6bab6f8141751129a0120062/image-png/onshape-airfoil-sketch-offset-failed.png)
 ![](https://fabricate.hackclub-assets.com/601c7391879bc9f0db6249b543a5db6b2684d44615082034f3737b75ff1773e1/image-png/onshape-full-airframe-wing-and-tail-spars.png)
 ![](https://fabricate.hackclub-assets.com/3be5a081af78823e8d08e637b56ddec7c45bc72a2acc593179cd9ef6b3c08e50/image-png/onshape-full-airframe-with-vertical-fin.png)
+![](https://fabricate.hackclub-assets.com/f8eee5cffe169916ef900901b5e752b3b9661f40a75c4074a220f34ae3cda778/image-png/onshape-fuselage-wing-ribs-perspective.png)
+![](https://fabricate.hackclub-assets.com/e2d56256eeaea57b8455b870c7a963ae331c88209edcb67dcad8b4dd26fb4248/image-png/onshape-fuselage-wing-ribs-small.png)
 ![](https://fabricate.hackclub-assets.com/7d1d295035cdb4de5ccbfdf259afd33a07b5e2f79da645025040fb7fa4780da4/image-png/onshape-fuselage-wing-ribs-top-view.png)
+![](https://fabricate.hackclub-assets.com/ece24a2397a62a1270fd156b025a130155ffe745dda526ffacdb0f91c407a578/image-png/onshape-rib-feature-error.png)
 ![](https://fabricate.hackclub-assets.com/12216b59786000c8d2ae25815dce644e7988780268f9513e7cb54837312f5e1a/image-png/onshape-section-view-cup-mount.png)
 ![](https://fabricate.hackclub-assets.com/de8a4795795c743dad5e1b1871f5ef3df63f4d27e85131aaf28a6f5048ce3eaf/image-png/onshape-tail-fin-rudder-and-rod.png)
 ![](https://fabricate.hackclub-assets.com/d1287f5f60e3516223d0e27104d27226dd05ae1f40d4a45344100b8a32812b57/image-png/onshape-wing-rib-airfoil-with-spar-hole.png)
 
-**Total time spent: 8h**
+**Total time spent: 5h**
