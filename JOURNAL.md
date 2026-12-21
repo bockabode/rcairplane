@@ -3,7 +3,7 @@ title: "CUSTOM RC AIRPLANE"
 github: "https://github.com/bockabode/rcairplane"
 description: "This is a fully custom airplane using a combination of 3D printed parts and foamboard. \nI've had a lot of fun designed and racing RC cars and planes and watching YouTubers like rctestflight and Flitetest. "
 created_at: "2026-12-01"
-total_time: "33h 12m"
+total_time: "38h 12m"
 ---
 
 # December 1, 2026: 3D model of wings/fuselage + testing
@@ -149,5 +149,22 @@ Finally I worked on the assembly in Onshape, cleaning it up to better communicat
 ![](https://fabricate.hackclub-assets.com/12216b59786000c8d2ae25815dce644e7988780268f9513e7cb54837312f5e1a/image-png/onshape-section-view-cup-mount.png)
 ![](https://fabricate.hackclub-assets.com/de8a4795795c743dad5e1b1871f5ef3df63f4d27e85131aaf28a6f5048ce3eaf/image-png/onshape-tail-fin-rudder-and-rod.png)
 ![](https://fabricate.hackclub-assets.com/d1287f5f60e3516223d0e27104d27226dd05ae1f40d4a45344100b8a32812b57/image-png/onshape-wing-rib-airfoil-with-spar-hole.png)
+
+**Total time spent: 5h**
+
+# December 20, 2026: Finishing touches on the design!
+<!-- fabricate:entry 7151 -->
+
+Finishing up the design of the plane! I added solid control surfaces so that reviewers can understanded where the ailerons, elevators, and vertical stabilizer.
+Updated readme and learned how to sort things in a repo into folders (use like /cad in the path to create a new folder)
+Added electronic parts to the assembly, some I found on Onshape and others I had to model myself. 
+Learned about how to balance CG (center of gravity) and moving the battery around gives me enough play for that. (I moved the wing pivot point back to ensure this)
+Overall just polishing the project to get it ready to submit.
+
+![](https://fabricate.hackclub-assets.com/c97bbd9c24a09399752dd9268649e3b23b737f2768ff339ec13b627e838f8e6d/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/a478f05cf2b92cdac179f4b42bd72c8ee98e05cf8600981a3468c943993c9859/image-png/image.png)
+
+![](https://fabricate.hackclub-assets.com/05202836b01f2748805f0dba50afaf9b1a55d95c17a29dfd252bdf926d1a065a/image-png/Screenshot_20261220_130752.png)
 
 **Total time spent: 5h**
